@@ -510,13 +510,3 @@ Check that:
 - The question is related to the available ICMR documents.
 - Retrieval thresholds and collection configuration are correct.
 
-## 16. Future Enhancements
-
-- Add more official ICMR Standard Treatment Workflows.
-- Improve clinical entity and relationship extraction.
-- Introduce expert-reviewed knowledge graph relationships.
-- Add graph visualization and evidence exploration.
-- Improve retrieval evaluation using Recall@K and other metrics.
-- Add automated answer evaluation and faithfulness checks.
-- Support more complex multi-document clinical questions.
-- Introduce document-level and page-level evidence navigation.
