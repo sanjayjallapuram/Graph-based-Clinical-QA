@@ -1,0 +1,414 @@
+{
+  "nodes": [
+    {
+      "node_id": "1726567245_diabetes_mellitus_type_2_p1_n1",
+      "name": "Diabetes Mellitus Type 2",
+      "node_type": "condition",
+      "evidence_text": "DIABETES MELLITUS TYPE 2",
+      "source_file": "1726567245_diabetes_mellitus_type_2.pdf",
+      "page": 1
+    },
+    {
+      "node_id": "1726567245_diabetes_mellitus_type_2_p1_n2",
+      "name": "Osmotic symptoms (polyuria, polydipsia, polyphagia, nocturia)",
+      "node_type": "symptom",
+      "evidence_text": "Osmotic symptoms (polyuria, polydipsia, polyphagia, nocturia)",
+      "source_file": "1726567245_diabetes_mellitus_type_2.pdf",
+      "page": 1
+    },
+    {
+      "node_id": "1726567245_diabetes_mellitus_type_2_p1_n3",
+      "name": "Fasting plasma glucose ≥126 mg/dL",
+      "node_type": "threshold",
+      "evidence_text": "FPG ≥126 mg/dl",
+      "source_file": "1726567245_diabetes_mellitus_type_2.pdf",
+      "page": 1
+    },
+    {
+      "node_id": "1726567245_diabetes_mellitus_type_2_p1_n4",
+      "name": "2‑hour plasma glucose ≥200 mg/dL",
+      "node_type": "threshold",
+      "evidence_text": "2‑h plasma glucose ≥200 mg/dl",
+      "source_file": "1726567245_diabetes_mellitus_type_2.pdf",
+      "page": 1
+    },
+    {
+      "node_id": "1726567245_diabetes_mellitus_type_2_p1_n5",
+      "name": "HbA1c ≥6.5%",
+      "node_type": "threshold",
+      "evidence_text": "HbA1c ≥ 6.5%",
+      "source_file": "1726567245_diabetes_mellitus_type_2.pdf",
+      "page": 1
+    },
+    {
+      "node_id": "1726567245_diabetes_mellitus_type_2_p1_n6",
+      "name": "First degree relative with diabetes",
+      "node_type": "risk_factor",
+      "evidence_text": "First degree relative with diabetes",
+      "source_file": "1726567245_diabetes_mellitus_type_2.pdf",
+      "page": 1
+    },
+    {
+      "node_id": "1726567245_diabetes_mellitus_type_2_p1_n7",
+      "name": "Physical inactivity",
+      "node_type": "risk_factor",
+      "evidence_text": "Physical inactivity",
+      "source_file": "1726567245_diabetes_mellitus_type_2.pdf",
+      "page": 1
+    },
+    {
+      "node_id": "1726567245_diabetes_mellitus_type_2_p1_n8",
+      "name": "Polycystic ovary syndrome (PCOS)",
+      "node_type": "risk_factor",
+      "evidence_text": "Polycystic ovary syndrome (PCOS)",
+      "source_file": "1726567245_diabetes_mellitus_type_2.pdf",
+      "page": 1
+    },
+    {
+      "node_id": "1726567245_diabetes_mellitus_type_2_p1_n9",
+      "name": "Dietary modification",
+      "node_type": "lifestyle",
+      "evidence_text": "Dietary modification",
+      "source_file": "1726567245_diabetes_mellitus_type_2.pdf",
+      "page": 1
+    },
+    {
+      "node_id": "1726567245_diabetes_mellitus_type_2_p1_n10",
+      "name": "Physical activity",
+      "node_type": "lifestyle",
+      "evidence_text": "Physical activity",
+      "source_file": "1726567245_diabetes_mellitus_type_2.pdf",
+      "page": 1
+    },
+    {
+      "node_id": "1778941063_hypertensioninadults_final_p1_n1",
+      "name": "Hypertension",
+      "node_type": "condition",
+      "evidence_text": "Hypertension is a SILENT KILLER as the majority of patients with high BP are asymptomatic!",
+      "source_file": "1778941063_hypertensioninadults_final.pdf",
+      "page": 1
+    },
+    {
+      "node_id": "1778941063_hypertensioninadults_final_p1_n2",
+      "name": "High salt",
+      "node_type": "risk_factor",
+      "evidence_text": "High salt",
+      "source_file": "1778941063_hypertensioninadults_final.pdf",
+      "page": 1
+    },
+    {
+      "node_id": "1778941063_hypertensioninadults_final_p1_n3",
+      "name": "Sedentary",
+      "node_type": "risk_factor",
+      "evidence_text": "Sedentary",
+      "source_file": "1778941063_hypertensioninadults_final.pdf",
+      "page": 1
+    },
+    {
+      "node_id": "1778941063_hypertensioninadults_final_p1_n4",
+      "name": "Tobacco and alcohol consumption",
+      "node_type": "risk_factor",
+      "evidence_text": "Tobacco and alcohol consumption",
+      "source_file": "1778941063_hypertensioninadults_final.pdf",
+      "page": 1
+    },
+    {
+      "node_id": "1778941063_hypertensioninadults_final_p1_n5",
+      "name": "Obesity",
+      "node_type": "risk_factor",
+      "evidence_text": "Obesity",
+      "source_file": "1778941063_hypertensioninadults_final.pdf",
+      "page": 1
+    },
+    {
+      "node_id": "1778941063_hypertensioninadults_final_p1_n6",
+      "name": "Normal BP threshold",
+      "node_type": "threshold",
+      "evidence_text": "Normal Systolic <120 AND Diastolic<80",
+      "source_file": "1778941063_hypertensioninadults_final.pdf",
+      "page": 1
+    },
+    {
+      "node_id": "1778941063_hypertensioninadults_final_p1_n7",
+      "name": "Elevated BP threshold",
+      "node_type": "threshold",
+      "evidence_text": "Elevated BP Systolic 120-139 AND/ OR Diastolic 80-89",
+      "source_file": "1778941063_hypertensioninadults_final.pdf",
+      "page": 1
+    },
+    {
+      "node_id": "1778941063_hypertensioninadults_final_p1_n8",
+      "name": "Hypertension Grade 1 threshold",
+      "node_type": "threshold",
+      "evidence_text": "Hypertension Grade 1 Systolic 140-159 AND/ OR Diastolic 90-99",
+      "source_file": "1778941063_hypertensioninadults_final.pdf",
+      "page": 1
+    },
+    {
+      "node_id": "1778941063_hypertensioninadults_final_p1_n9",
+      "name": "Hypertension Grade 2 threshold",
+      "node_type": "threshold",
+      "evidence_text": "Hypertension Grade 2 Systolic 160-179 AND/ OR Diastolic 100-109",
+      "source_file": "1778941063_hypertensioninadults_final.pdf",
+      "page": 1
+    },
+    {
+      "node_id": "1778941063_hypertensioninadults_final_p1_n10",
+      "name": "Hypertension Grade 3 threshold",
+      "node_type": "threshold",
+      "evidence_text": "Hypertension Grade 3 Systolic ≥ 180 AND/ OR Diastolic ≥ 110",
+      "source_file": "1778941063_hypertensioninadults_final.pdf",
+      "page": 1
+    },
+    {
+      "node_id": "1778941063_hypertensioninadults_final_p1_n11",
+      "name": "Diagnostic BP threshold",
+      "node_type": "threshold",
+      "evidence_text": "Systolic BP ≥140 AND/OR Diastolic BP ≥90 mmHg on two different clinic visits",
+      "source_file": "1778941063_hypertensioninadults_final.pdf",
+      "page": 1
+    },
+    {
+      "node_id": "1778941063_hypertensioninadults_final_p1_n12",
+      "name": "Amlodipine",
+      "node_type": "treatment",
+      "evidence_text": "Prescribe Amlodipine 5mg",
+      "source_file": "1778941063_hypertensioninadults_final.pdf",
+      "page": 1
+    },
+    {
+      "node_id": "1778941063_hypertensioninadults_final_p1_n13",
+      "name": "Telmisartan",
+      "node_type": "treatment",
+      "evidence_text": "Add Telmisartan 40mg",
+      "source_file": "1778941063_hypertensioninadults_final.pdf",
+      "page": 1
+    },
+    {
+      "node_id": "1778941063_hypertensioninadults_final_p1_n14",
+      "name": "Chlorthalidone",
+      "node_type": "treatment",
+      "evidence_text": "Add Chlorthalidone 12.5mg",
+      "source_file": "1778941063_hypertensioninadults_final.pdf",
+      "page": 1
+    },
+    {
+      "node_id": "1778941063_hypertensioninadults_final_p1_n15",
+      "name": "Limit salt intake <5g/day",
+      "node_type": "lifestyle",
+      "evidence_text": "Limit salt intake to <5g/day",
+      "source_file": "1778941063_hypertensioninadults_final.pdf",
+      "page": 1
+    },
+    {
+      "node_id": "1778941063_hypertensioninadults_final_p1_n16",
+      "name": "Physical activity 30 minutes daily",
+      "node_type": "lifestyle",
+      "evidence_text": "Physical Activity: 30 minutes daily",
+      "source_file": "1778941063_hypertensioninadults_final.pdf",
+      "page": 1
+    },
+    {
+      "node_id": "1778941063_hypertensioninadults_final_p1_n17",
+      "name": "Weight management BMI <23 kg/m2",
+      "node_type": "lifestyle",
+      "evidence_text": "Weight Management: Keep BMI <23 kg/m2",
+      "source_file": "1778941063_hypertensioninadults_final.pdf",
+      "page": 1
+    },
+    {
+      "node_id": "1778941063_hypertensioninadults_final_p1_n18",
+      "name": "BP measurement at every clinical visit",
+      "node_type": "monitoring",
+      "evidence_text": "BP to be measured at every clinical visit",
+      "source_file": "1778941063_hypertensioninadults_final.pdf",
+      "page": 1
+    },
+    {
+      "node_id": "1778941063_hypertensioninadults_final_p1_n19",
+      "name": "Orthostatic BP assessment in adults ≥65 years",
+      "node_type": "monitoring",
+      "evidence_text": "Assess orthostatic BP at every visit of adults ≥ 65 years",
+      "source_file": "1778941063_hypertensioninadults_final.pdf",
+      "page": 1
+    },
+    {
+      "node_id": "1778941063_hypertensioninadults_final_p1_n20",
+      "name": "Referral for suspected organ damage",
+      "node_type": "referral",
+      "evidence_text": "Refer/admit if symptoms or organ damage suspected",
+      "source_file": "1778941063_hypertensioninadults_final.pdf",
+      "page": 1
+    }
+  ],
+  "edges": [
+    {
+      "source_node_id": "1726567245_diabetes_mellitus_type_2_p1_n1",
+      "relation": "has_symptom",
+      "target_node_id": "1726567245_diabetes_mellitus_type_2_p1_n2",
+      "evidence_text": "Osmotic symptoms (polyuria, polydipsia, polyphagia, nocturia)",
+      "source_file": "1726567245_diabetes_mellitus_type_2.pdf",
+      "page": 1
+    },
+    {
+      "source_node_id": "1726567245_diabetes_mellitus_type_2_p1_n1",
+      "relation": "has_threshold",
+      "target_node_id": "1726567245_diabetes_mellitus_type_2_p1_n3",
+      "evidence_text": "FPG ≥126 mg/dL",
+      "source_file": "1726567245_diabetes_mellitus_type_2.pdf",
+      "page": 1
+    },
+    {
+      "source_node_id": "1726567245_diabetes_mellitus_type_2_p1_n1",
+      "relation": "has_threshold",
+      "target_node_id": "1726567245_diabetes_mellitus_type_2_p1_n4",
+      "evidence_text": "2‑hour plasma glucose ≥200 mg/dL",
+      "source_file": "1726567245_diabetes_mellitus_type_2.pdf",
+      "page": 1
+    },
+    {
+      "source_node_id": "1726567245_diabetes_mellitus_type_2_p1_n1",
+      "relation": "has_threshold",
+      "target_node_id": "1726567245_diabetes_mellitus_type_2_p1_n5",
+      "evidence_text": "HbA1c ≥6.5%",
+      "source_file": "1726567245_diabetes_mellitus_type_2.pdf",
+      "page": 1
+    },
+    {
+      "source_node_id": "1726567245_diabetes_mellitus_type_2_p1_n1",
+      "relation": "has_risk_factor",
+      "target_node_id": "1726567245_diabetes_mellitus_type_2_p1_n6",
+      "evidence_text": "First degree relative with diabetes",
+      "source_file": "1726567245_diabetes_mellitus_type_2.pdf",
+      "page": 1
+    },
+    {
+      "source_node_id": "1726567245_diabetes_mellitus_type_2_p1_n1",
+      "relation": "has_risk_factor",
+      "target_node_id": "1726567245_diabetes_mellitus_type_2_p1_n7",
+      "evidence_text": "Physical inactivity",
+      "source_file": "1726567245_diabetes_mellitus_type_2.pdf",
+      "page": 1
+    },
+    {
+      "source_node_id": "1726567245_diabetes_mellitus_type_2_p1_n1",
+      "relation": "has_risk_factor",
+      "target_node_id": "1726567245_diabetes_mellitus_type_2_p1_n8",
+      "evidence_text": "Polycystic ovary syndrome (PCOS)",
+      "source_file": "1726567245_diabetes_mellitus_type_2.pdf",
+      "page": 1
+    },
+    {
+      "source_node_id": "1726567245_diabetes_mellitus_type_2_p1_n1",
+      "relation": "managed_by",
+      "target_node_id": "1726567245_diabetes_mellitus_type_2_p1_n9",
+      "evidence_text": "• Dietary modification",
+      "source_file": "1726567245_diabetes_mellitus_type_2.pdf",
+      "page": 1
+    },
+    {
+      "source_node_id": "1726567245_diabetes_mellitus_type_2_p1_n1",
+      "relation": "managed_by",
+      "target_node_id": "1726567245_diabetes_mellitus_type_2_p1_n10",
+      "evidence_text": "• Physical activity",
+      "source_file": "1726567245_diabetes_mellitus_type_2.pdf",
+      "page": 1
+    },
+    {
+      "source_node_id": "1778941063_hypertensioninadults_final_p1_n1",
+      "relation": "has_risk_factor",
+      "target_node_id": "1778941063_hypertensioninadults_final_p1_n2",
+      "evidence_text": "• High salt",
+      "source_file": "1778941063_hypertensioninadults_final.pdf",
+      "page": 1
+    },
+    {
+      "source_node_id": "1778941063_hypertensioninadults_final_p1_n1",
+      "relation": "has_risk_factor",
+      "target_node_id": "1778941063_hypertensioninadults_final_p1_n3",
+      "evidence_text": "• Sedentary",
+      "source_file": "1778941063_hypertensioninadults_final.pdf",
+      "page": 1
+    },
+    {
+      "source_node_id": "1778941063_hypertensioninadults_final_p1_n1",
+      "relation": "has_risk_factor",
+      "target_node_id": "1778941063_hypertensioninadults_final_p1_n4",
+      "evidence_text": "• Tobacco and alcohol",
+      "source_file": "1778941063_hypertensioninadults_final.pdf",
+      "page": 1
+    },
+    {
+      "source_node_id": "1778941063_hypertensioninadults_final_p1_n1",
+      "relation": "has_risk_factor",
+      "target_node_id": "1778941063_hypertensioninadults_final_p1_n5",
+      "evidence_text": "• Obesity",
+      "source_file": "1778941063_hypertensioninadults_final.pdf",
+      "page": 1
+    },
+    {
+      "source_node_id": "1778941063_hypertensioninadults_final_p1_n1",
+      "relation": "has_threshold",
+      "target_node_id": "1778941063_hypertensioninadults_final_p1_n6",
+      "evidence_text": "Normal             Systolic <120 AND Diastolic<80",
+      "source_file": "1778941063_hypertensioninadults_final.pdf",
+      "page": 1
+    },
+    {
+      "source_node_id": "1778941063_hypertensioninadults_final_p1_n1",
+      "relation": "has_threshold",
+      "target_node_id": "1778941063_hypertensioninadults_final_p1_n7",
+      "evidence_text": "Elevated BP      Systolic 120-139 AND/ OR Diastolic 80-89",
+      "source_file": "1778941063_hypertensioninadults_final.pdf",
+      "page": 1
+    },
+    {
+      "source_node_id": "1778941063_hypertensioninadults_final_p1_n1",
+      "relation": "has_threshold",
+      "target_node_id": "1778941063_hypertensioninadults_final_p1_n8",
+      "evidence_text": "Hypertension     Grade 1              Systolic 140-159 AND/ OR Diastolic 90-99",
+      "source_file": "1778941063_hypertensioninadults_final.pdf",
+      "page": 1
+    },
+    {
+      "source_node_id": "1778941063_hypertensioninadults_final_p1_n1",
+      "relation": "has_threshold",
+      "target_node_id": "1778941063_hypertensioninadults_final_p1_n9",
+      "evidence_text": "Hypertension     Grade 2             Systolic 160-179 AND/ OR Diastolic 100-109",
+      "source_file": "1778941063_hypertensioninadults_final.pdf",
+      "page": 1
+    },
+    {
+      "source_node_id": "1778941063_hypertensioninadults_final_p1_n1",
+      "relation": "has_threshold",
+      "target_node_id": "1778941063_hypertensioninadults_final_p1_n10",
+      "evidence_text": "Hypertension       Grade 3              Systolic ≥ 180 AND/ OR Diastolic ≥ 110",
+      "source_file": "1778941063_hypertensioninadults_final.pdf",
+      "page": 1
+    },
+    {
+      "source_node_id": "1778941063_hypertensioninadults_final_p1_n1",
+      "relation": "has_threshold",
+      "target_node_id": "1778941063_hypertensioninadults_final_p1_n11",
+      "evidence_text": "Systolic BP ≥140 AND/OR Diastolic BP ≥ 90 mmHg on two different clinic visits",
+      "source_file": "1778941063_hypertensioninadults_final.pdf",
+      "page": 1
+    },
+    {
+      "source_node_id": "1778941063_hypertensioninadults_final_p1_n1",
+      "relation": "treated_with",
+      "target_node_id": "1778941063_hypertensioninadults_final_p1_n12",
+      "evidence_text": "Prescribe Amlodipine 5mg",
+      "source_file": "1778941063_hypertensioninadults_final.pdf",
+      "page": 1
+    },
+    {
+      "source_node_id": "1778941063_hypertensioninadults_final_p1_n1",
+      "relation": "treated_with",
+      "target_node_id": "1778941063_hypertensioninadults_final_p1_n13",
+      "evidence_text": "Add Telmisartan 40mg",
+      "source_file": "1778941063_hypertensioninadults_final.pdf",
+      "page": 1
+    }
+  ]
+}

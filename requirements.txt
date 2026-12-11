@@ -1,0 +1,12 @@
+pymupdf
+groq
+python-dotenv
+pydantic
+networkx
+chromadb
+sentence-transformers
+streamlit
+pandas
+fastapi
+uvicorn[standard]
+pydantic

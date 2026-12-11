@@ -1,0 +1,383 @@
+{
+  "accepted_for_review": [
+    {
+      "source_node_id": "1726567245_diabetes_mellitus_type_2_p1_n1",
+      "relation": "has_symptom",
+      "target_node_id": "1726567245_diabetes_mellitus_type_2_p1_n2",
+      "evidence_text": "Osmotic symptoms (polyuria, polydipsia, polyphagia, nocturia)",
+      "source_file": "1726567245_diabetes_mellitus_type_2.pdf",
+      "page": 1,
+      "validation_method": "exact_normalized_block_match",
+      "validation_status": "evidence_matched_pending_clinical_review",
+      "source_block": 68,
+      "source_bbox": [
+        285.13,
+        1030.44,
+        813.28,
+        1276.07
+      ],
+      "review_note": ""
+    },
+    {
+      "source_node_id": "1726567245_diabetes_mellitus_type_2_p1_n1",
+      "relation": "has_threshold",
+      "target_node_id": "1726567245_diabetes_mellitus_type_2_p1_n3",
+      "evidence_text": "FPG ≥126 mg/dL",
+      "source_file": "1726567245_diabetes_mellitus_type_2.pdf",
+      "page": 1,
+      "validation_method": "diabetes_visual_region_component_match",
+      "validation_status": "visual_region_match_pending_clinical_review",
+      "source_block": "visual_region",
+      "source_bbox": [
+        380,
+        270,
+        850,
+        390
+      ],
+      "review_note": "Diagnostic-region components matched. Confirm branch association against original PDF."
+    },
+    {
+      "source_node_id": "1726567245_diabetes_mellitus_type_2_p1_n1",
+      "relation": "has_threshold",
+      "target_node_id": "1726567245_diabetes_mellitus_type_2_p1_n4",
+      "evidence_text": "2‑hour plasma glucose ≥200 mg/dL",
+      "source_file": "1726567245_diabetes_mellitus_type_2.pdf",
+      "page": 1,
+      "validation_method": "diabetes_visual_region_component_match",
+      "validation_status": "visual_region_match_pending_clinical_review",
+      "source_block": "visual_region",
+      "source_bbox": [
+        380,
+        270,
+        850,
+        390
+      ],
+      "review_note": "Diagnostic-region components matched. Confirm branch association against original PDF."
+    },
+    {
+      "source_node_id": "1726567245_diabetes_mellitus_type_2_p1_n1",
+      "relation": "has_threshold",
+      "target_node_id": "1726567245_diabetes_mellitus_type_2_p1_n5",
+      "evidence_text": "HbA1c ≥6.5%",
+      "source_file": "1726567245_diabetes_mellitus_type_2.pdf",
+      "page": 1,
+      "validation_method": "exact_normalized_block_match",
+      "validation_status": "evidence_matched_pending_clinical_review",
+      "source_block": 51,
+      "source_bbox": [
+        285.12,
+        1285.95,
+        809.42,
+        1463.64
+      ],
+      "review_note": ""
+    },
+    {
+      "source_node_id": "1726567245_diabetes_mellitus_type_2_p1_n1",
+      "relation": "has_risk_factor",
+      "target_node_id": "1726567245_diabetes_mellitus_type_2_p1_n6",
+      "evidence_text": "First degree relative with diabetes",
+      "source_file": "1726567245_diabetes_mellitus_type_2.pdf",
+      "page": 1,
+      "validation_method": "exact_normalized_block_match",
+      "validation_status": "evidence_matched_pending_clinical_review",
+      "source_block": 56,
+      "source_bbox": [
+        19.08,
+        1136.83,
+        264.64,
+        1155.08
+      ],
+      "review_note": ""
+    },
+    {
+      "source_node_id": "1726567245_diabetes_mellitus_type_2_p1_n1",
+      "relation": "has_risk_factor",
+      "target_node_id": "1726567245_diabetes_mellitus_type_2_p1_n7",
+      "evidence_text": "Physical inactivity",
+      "source_file": "1726567245_diabetes_mellitus_type_2.pdf",
+      "page": 1,
+      "validation_method": "exact_normalized_block_match",
+      "validation_status": "evidence_matched_pending_clinical_review",
+      "source_block": 62,
+      "source_bbox": [
+        19.08,
+        1298.86,
+        151.4,
+        1317.12
+      ],
+      "review_note": ""
+    },
+    {
+      "source_node_id": "1726567245_diabetes_mellitus_type_2_p1_n1",
+      "relation": "has_risk_factor",
+      "target_node_id": "1726567245_diabetes_mellitus_type_2_p1_n8",
+      "evidence_text": "Polycystic ovary syndrome (PCOS)",
+      "source_file": "1726567245_diabetes_mellitus_type_2.pdf",
+      "page": 1,
+      "validation_method": "exact_normalized_block_match",
+      "validation_status": "evidence_matched_pending_clinical_review",
+      "source_block": 63,
+      "source_bbox": [
+        19.08,
+        1325.87,
+        265.05,
+        1344.12
+      ],
+      "review_note": ""
+    },
+    {
+      "source_node_id": "1726567245_diabetes_mellitus_type_2_p1_n1",
+      "relation": "managed_by",
+      "target_node_id": "1726567245_diabetes_mellitus_type_2_p1_n9",
+      "evidence_text": "• Dietary modification",
+      "source_file": "1726567245_diabetes_mellitus_type_2.pdf",
+      "page": 1,
+      "validation_method": "exact_normalized_block_match",
+      "validation_status": "evidence_matched_pending_clinical_review",
+      "source_block": 37,
+      "source_bbox": [
+        243.12,
+        622.38,
+        393.32,
+        640.64
+      ],
+      "review_note": ""
+    },
+    {
+      "source_node_id": "1726567245_diabetes_mellitus_type_2_p1_n1",
+      "relation": "managed_by",
+      "target_node_id": "1726567245_diabetes_mellitus_type_2_p1_n10",
+      "evidence_text": "• Physical activity",
+      "source_file": "1726567245_diabetes_mellitus_type_2.pdf",
+      "page": 1,
+      "validation_method": "exact_normalized_block_match",
+      "validation_status": "evidence_matched_pending_clinical_review",
+      "source_block": 40,
+      "source_bbox": [
+        243.12,
+        688.36,
+        359.66,
+        706.62
+      ],
+      "review_note": ""
+    },
+    {
+      "source_node_id": "1778941063_hypertensioninadults_final_p1_n1",
+      "relation": "has_risk_factor",
+      "target_node_id": "1778941063_hypertensioninadults_final_p1_n2",
+      "evidence_text": "• High salt",
+      "source_file": "1778941063_hypertensioninadults_final.pdf",
+      "page": 1,
+      "validation_method": "exact_normalized_block_match",
+      "validation_status": "evidence_matched_pending_clinical_review",
+      "source_block": 12,
+      "source_bbox": [
+        392.34,
+        186.65,
+        476.2,
+        338.67
+      ],
+      "review_note": ""
+    },
+    {
+      "source_node_id": "1778941063_hypertensioninadults_final_p1_n1",
+      "relation": "has_risk_factor",
+      "target_node_id": "1778941063_hypertensioninadults_final_p1_n3",
+      "evidence_text": "• Sedentary",
+      "source_file": "1778941063_hypertensioninadults_final.pdf",
+      "page": 1,
+      "validation_method": "exact_normalized_block_match",
+      "validation_status": "evidence_matched_pending_clinical_review",
+      "source_block": 12,
+      "source_bbox": [
+        392.34,
+        186.65,
+        476.2,
+        338.67
+      ],
+      "review_note": ""
+    },
+    {
+      "source_node_id": "1778941063_hypertensioninadults_final_p1_n1",
+      "relation": "has_risk_factor",
+      "target_node_id": "1778941063_hypertensioninadults_final_p1_n4",
+      "evidence_text": "• Tobacco and alcohol",
+      "source_file": "1778941063_hypertensioninadults_final.pdf",
+      "page": 1,
+      "validation_method": "exact_normalized_block_match",
+      "validation_status": "evidence_matched_pending_clinical_review",
+      "source_block": 12,
+      "source_bbox": [
+        392.34,
+        186.65,
+        476.2,
+        338.67
+      ],
+      "review_note": ""
+    },
+    {
+      "source_node_id": "1778941063_hypertensioninadults_final_p1_n1",
+      "relation": "has_risk_factor",
+      "target_node_id": "1778941063_hypertensioninadults_final_p1_n5",
+      "evidence_text": "• Obesity",
+      "source_file": "1778941063_hypertensioninadults_final.pdf",
+      "page": 1,
+      "validation_method": "exact_normalized_block_match",
+      "validation_status": "evidence_matched_pending_clinical_review",
+      "source_block": 12,
+      "source_bbox": [
+        392.34,
+        186.65,
+        476.2,
+        338.67
+      ],
+      "review_note": ""
+    },
+    {
+      "source_node_id": "1778941063_hypertensioninadults_final_p1_n1",
+      "relation": "has_threshold",
+      "target_node_id": "1778941063_hypertensioninadults_final_p1_n6",
+      "evidence_text": "Normal             Systolic <120 AND Diastolic<80",
+      "source_file": "1778941063_hypertensioninadults_final.pdf",
+      "page": 1,
+      "validation_method": "hypertension_table_row_component_match",
+      "validation_status": "visual_region_match_pending_clinical_review",
+      "source_block": "visual_region",
+      "source_bbox": [
+        490,
+        195,
+        735,
+        235
+      ],
+      "review_note": "Classification row components matched within the configured visual region. Clinical interpretation still requires review."
+    },
+    {
+      "source_node_id": "1778941063_hypertensioninadults_final_p1_n1",
+      "relation": "has_threshold",
+      "target_node_id": "1778941063_hypertensioninadults_final_p1_n7",
+      "evidence_text": "Elevated BP      Systolic 120-139 AND/ OR Diastolic 80-89",
+      "source_file": "1778941063_hypertensioninadults_final.pdf",
+      "page": 1,
+      "validation_method": "hypertension_table_row_component_match",
+      "validation_status": "visual_region_match_pending_clinical_review",
+      "source_block": "visual_region",
+      "source_bbox": [
+        480,
+        240,
+        735,
+        280
+      ],
+      "review_note": "Classification row components matched within the configured visual region. Clinical interpretation still requires review."
+    },
+    {
+      "source_node_id": "1778941063_hypertensioninadults_final_p1_n1",
+      "relation": "has_threshold",
+      "target_node_id": "1778941063_hypertensioninadults_final_p1_n8",
+      "evidence_text": "Hypertension     Grade 1              Systolic 140-159 AND/ OR Diastolic 90-99",
+      "source_file": "1778941063_hypertensioninadults_final.pdf",
+      "page": 1,
+      "validation_method": "hypertension_table_row_component_match",
+      "validation_status": "visual_region_match_pending_clinical_review",
+      "source_block": "visual_region",
+      "source_bbox": [
+        480,
+        270,
+        735,
+        310
+      ],
+      "review_note": "Classification row components matched within the configured visual region. Clinical interpretation still requires review."
+    },
+    {
+      "source_node_id": "1778941063_hypertensioninadults_final_p1_n1",
+      "relation": "has_threshold",
+      "target_node_id": "1778941063_hypertensioninadults_final_p1_n9",
+      "evidence_text": "Hypertension     Grade 2             Systolic 160-179 AND/ OR Diastolic 100-109",
+      "source_file": "1778941063_hypertensioninadults_final.pdf",
+      "page": 1,
+      "validation_method": "hypertension_table_row_component_match",
+      "validation_status": "visual_region_match_pending_clinical_review",
+      "source_block": "visual_region",
+      "source_bbox": [
+        480,
+        300,
+        735,
+        340
+      ],
+      "review_note": "Classification row components matched within the configured visual region. Clinical interpretation still requires review."
+    },
+    {
+      "source_node_id": "1778941063_hypertensioninadults_final_p1_n1",
+      "relation": "has_threshold",
+      "target_node_id": "1778941063_hypertensioninadults_final_p1_n10",
+      "evidence_text": "Hypertension       Grade 3              Systolic ≥ 180 AND/ OR Diastolic ≥ 110",
+      "source_file": "1778941063_hypertensioninadults_final.pdf",
+      "page": 1,
+      "validation_method": "hypertension_table_row_component_match",
+      "validation_status": "visual_region_match_pending_clinical_review",
+      "source_block": "visual_region",
+      "source_bbox": [
+        480,
+        330,
+        735,
+        375
+      ],
+      "review_note": "Classification row components matched within the configured visual region. Clinical interpretation still requires review."
+    },
+    {
+      "source_node_id": "1778941063_hypertensioninadults_final_p1_n1",
+      "relation": "has_threshold",
+      "target_node_id": "1778941063_hypertensioninadults_final_p1_n11",
+      "evidence_text": "Systolic BP ≥140 AND/OR Diastolic BP ≥ 90 mmHg on two different clinic visits",
+      "source_file": "1778941063_hypertensioninadults_final.pdf",
+      "page": 1,
+      "validation_method": "exact_normalized_block_match",
+      "validation_status": "evidence_matched_pending_clinical_review",
+      "source_block": 14,
+      "source_bbox": [
+        397.03,
+        414.23,
+        614.66,
+        558.26
+      ],
+      "review_note": ""
+    },
+    {
+      "source_node_id": "1778941063_hypertensioninadults_final_p1_n1",
+      "relation": "treated_with",
+      "target_node_id": "1778941063_hypertensioninadults_final_p1_n12",
+      "evidence_text": "Prescribe Amlodipine 5mg",
+      "source_file": "1778941063_hypertensioninadults_final.pdf",
+      "page": 1,
+      "validation_method": "exact_normalized_block_match",
+      "validation_status": "evidence_matched_pending_clinical_review",
+      "source_block": 23,
+      "source_bbox": [
+        436.82,
+        889.83,
+        778.99,
+        1133.01
+      ],
+      "review_note": ""
+    },
+    {
+      "source_node_id": "1778941063_hypertensioninadults_final_p1_n1",
+      "relation": "treated_with",
+      "target_node_id": "1778941063_hypertensioninadults_final_p1_n13",
+      "evidence_text": "Add Telmisartan 40mg",
+      "source_file": "1778941063_hypertensioninadults_final.pdf",
+      "page": 1,
+      "validation_method": "exact_normalized_block_match",
+      "validation_status": "evidence_matched_pending_clinical_review",
+      "source_block": 23,
+      "source_bbox": [
+        436.82,
+        889.83,
+        778.99,
+        1133.01
+      ],
+      "review_note": ""
+    }
+  ],
+  "pending_review": []
+}

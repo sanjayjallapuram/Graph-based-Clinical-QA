@@ -1,0 +1,438 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d12" for="edge" attr.name="source_bbox" attr.type="string" />
+  <key id="d11" for="edge" attr.name="source_block" attr.type="string" />
+  <key id="d10" for="edge" attr.name="validation_status" attr.type="string" />
+  <key id="d9" for="edge" attr.name="validation_method" attr.type="string" />
+  <key id="d8" for="edge" attr.name="page" attr.type="string" />
+  <key id="d7" for="edge" attr.name="source_file" attr.type="string" />
+  <key id="d6" for="edge" attr.name="evidence_text" attr.type="string" />
+  <key id="d5" for="edge" attr.name="relation" attr.type="string" />
+  <key id="d4" for="node" attr.name="page" attr.type="string" />
+  <key id="d3" for="node" attr.name="source_file" attr.type="string" />
+  <key id="d2" for="node" attr.name="evidence_text" attr.type="string" />
+  <key id="d1" for="node" attr.name="node_type" attr.type="string" />
+  <key id="d0" for="node" attr.name="name" attr.type="string" />
+  <graph edgedefault="directed">
+    <node id="1726567245_diabetes_mellitus_type_2_p1_n1">
+      <data key="d0">Diabetes Mellitus Type 2</data>
+      <data key="d1">condition</data>
+      <data key="d2">DIABETES MELLITUS TYPE 2</data>
+      <data key="d3">1726567245_diabetes_mellitus_type_2.pdf</data>
+      <data key="d4">1</data>
+    </node>
+    <node id="1726567245_diabetes_mellitus_type_2_p1_n2">
+      <data key="d0">Osmotic symptoms (polyuria, polydipsia, polyphagia, nocturia)</data>
+      <data key="d1">symptom</data>
+      <data key="d2">Osmotic symptoms (polyuria, polydipsia, polyphagia, nocturia)</data>
+      <data key="d3">1726567245_diabetes_mellitus_type_2.pdf</data>
+      <data key="d4">1</data>
+    </node>
+    <node id="1726567245_diabetes_mellitus_type_2_p1_n3">
+      <data key="d0">Fasting plasma glucose ≥126 mg/dL</data>
+      <data key="d1">threshold</data>
+      <data key="d2">FPG ≥126 mg/dl</data>
+      <data key="d3">1726567245_diabetes_mellitus_type_2.pdf</data>
+      <data key="d4">1</data>
+    </node>
+    <node id="1726567245_diabetes_mellitus_type_2_p1_n4">
+      <data key="d0">2‑hour plasma glucose ≥200 mg/dL</data>
+      <data key="d1">threshold</data>
+      <data key="d2">2‑h plasma glucose ≥200 mg/dl</data>
+      <data key="d3">1726567245_diabetes_mellitus_type_2.pdf</data>
+      <data key="d4">1</data>
+    </node>
+    <node id="1726567245_diabetes_mellitus_type_2_p1_n5">
+      <data key="d0">HbA1c ≥6.5%</data>
+      <data key="d1">threshold</data>
+      <data key="d2">HbA1c ≥ 6.5%</data>
+      <data key="d3">1726567245_diabetes_mellitus_type_2.pdf</data>
+      <data key="d4">1</data>
+    </node>
+    <node id="1726567245_diabetes_mellitus_type_2_p1_n6">
+      <data key="d0">First degree relative with diabetes</data>
+      <data key="d1">risk_factor</data>
+      <data key="d2">First degree relative with diabetes</data>
+      <data key="d3">1726567245_diabetes_mellitus_type_2.pdf</data>
+      <data key="d4">1</data>
+    </node>
+    <node id="1726567245_diabetes_mellitus_type_2_p1_n7">
+      <data key="d0">Physical inactivity</data>
+      <data key="d1">risk_factor</data>
+      <data key="d2">Physical inactivity</data>
+      <data key="d3">1726567245_diabetes_mellitus_type_2.pdf</data>
+      <data key="d4">1</data>
+    </node>
+    <node id="1726567245_diabetes_mellitus_type_2_p1_n8">
+      <data key="d0">Polycystic ovary syndrome (PCOS)</data>
+      <data key="d1">risk_factor</data>
+      <data key="d2">Polycystic ovary syndrome (PCOS)</data>
+      <data key="d3">1726567245_diabetes_mellitus_type_2.pdf</data>
+      <data key="d4">1</data>
+    </node>
+    <node id="1726567245_diabetes_mellitus_type_2_p1_n9">
+      <data key="d0">Dietary modification</data>
+      <data key="d1">lifestyle</data>
+      <data key="d2">Dietary modification</data>
+      <data key="d3">1726567245_diabetes_mellitus_type_2.pdf</data>
+      <data key="d4">1</data>
+    </node>
+    <node id="1726567245_diabetes_mellitus_type_2_p1_n10">
+      <data key="d0">Physical activity</data>
+      <data key="d1">lifestyle</data>
+      <data key="d2">Physical activity</data>
+      <data key="d3">1726567245_diabetes_mellitus_type_2.pdf</data>
+      <data key="d4">1</data>
+    </node>
+    <node id="1778941063_hypertensioninadults_final_p1_n1">
+      <data key="d0">Hypertension</data>
+      <data key="d1">condition</data>
+      <data key="d2">Hypertension is a SILENT KILLER as the majority of patients with high BP are asymptomatic!</data>
+      <data key="d3">1778941063_hypertensioninadults_final.pdf</data>
+      <data key="d4">1</data>
+    </node>
+    <node id="1778941063_hypertensioninadults_final_p1_n2">
+      <data key="d0">High salt</data>
+      <data key="d1">risk_factor</data>
+      <data key="d2">High salt</data>
+      <data key="d3">1778941063_hypertensioninadults_final.pdf</data>
+      <data key="d4">1</data>
+    </node>
+    <node id="1778941063_hypertensioninadults_final_p1_n3">
+      <data key="d0">Sedentary</data>
+      <data key="d1">risk_factor</data>
+      <data key="d2">Sedentary</data>
+      <data key="d3">1778941063_hypertensioninadults_final.pdf</data>
+      <data key="d4">1</data>
+    </node>
+    <node id="1778941063_hypertensioninadults_final_p1_n4">
+      <data key="d0">Tobacco and alcohol consumption</data>
+      <data key="d1">risk_factor</data>
+      <data key="d2">Tobacco and alcohol consumption</data>
+      <data key="d3">1778941063_hypertensioninadults_final.pdf</data>
+      <data key="d4">1</data>
+    </node>
+    <node id="1778941063_hypertensioninadults_final_p1_n5">
+      <data key="d0">Obesity</data>
+      <data key="d1">risk_factor</data>
+      <data key="d2">Obesity</data>
+      <data key="d3">1778941063_hypertensioninadults_final.pdf</data>
+      <data key="d4">1</data>
+    </node>
+    <node id="1778941063_hypertensioninadults_final_p1_n6">
+      <data key="d0">Normal BP threshold</data>
+      <data key="d1">threshold</data>
+      <data key="d2">Normal Systolic &lt;120 AND Diastolic&lt;80</data>
+      <data key="d3">1778941063_hypertensioninadults_final.pdf</data>
+      <data key="d4">1</data>
+    </node>
+    <node id="1778941063_hypertensioninadults_final_p1_n7">
+      <data key="d0">Elevated BP threshold</data>
+      <data key="d1">threshold</data>
+      <data key="d2">Elevated BP Systolic 120-139 AND/ OR Diastolic 80-89</data>
+      <data key="d3">1778941063_hypertensioninadults_final.pdf</data>
+      <data key="d4">1</data>
+    </node>
+    <node id="1778941063_hypertensioninadults_final_p1_n8">
+      <data key="d0">Hypertension Grade 1 threshold</data>
+      <data key="d1">threshold</data>
+      <data key="d2">Hypertension Grade 1 Systolic 140-159 AND/ OR Diastolic 90-99</data>
+      <data key="d3">1778941063_hypertensioninadults_final.pdf</data>
+      <data key="d4">1</data>
+    </node>
+    <node id="1778941063_hypertensioninadults_final_p1_n9">
+      <data key="d0">Hypertension Grade 2 threshold</data>
+      <data key="d1">threshold</data>
+      <data key="d2">Hypertension Grade 2 Systolic 160-179 AND/ OR Diastolic 100-109</data>
+      <data key="d3">1778941063_hypertensioninadults_final.pdf</data>
+      <data key="d4">1</data>
+    </node>
+    <node id="1778941063_hypertensioninadults_final_p1_n10">
+      <data key="d0">Hypertension Grade 3 threshold</data>
+      <data key="d1">threshold</data>
+      <data key="d2">Hypertension Grade 3 Systolic ≥ 180 AND/ OR Diastolic ≥ 110</data>
+      <data key="d3">1778941063_hypertensioninadults_final.pdf</data>
+      <data key="d4">1</data>
+    </node>
+    <node id="1778941063_hypertensioninadults_final_p1_n11">
+      <data key="d0">Diagnostic BP threshold</data>
+      <data key="d1">threshold</data>
+      <data key="d2">Systolic BP ≥140 AND/OR Diastolic BP ≥90 mmHg on two different clinic visits</data>
+      <data key="d3">1778941063_hypertensioninadults_final.pdf</data>
+      <data key="d4">1</data>
+    </node>
+    <node id="1778941063_hypertensioninadults_final_p1_n12">
+      <data key="d0">Amlodipine</data>
+      <data key="d1">treatment</data>
+      <data key="d2">Prescribe Amlodipine 5mg</data>
+      <data key="d3">1778941063_hypertensioninadults_final.pdf</data>
+      <data key="d4">1</data>
+    </node>
+    <node id="1778941063_hypertensioninadults_final_p1_n13">
+      <data key="d0">Telmisartan</data>
+      <data key="d1">treatment</data>
+      <data key="d2">Add Telmisartan 40mg</data>
+      <data key="d3">1778941063_hypertensioninadults_final.pdf</data>
+      <data key="d4">1</data>
+    </node>
+    <node id="1778941063_hypertensioninadults_final_p1_n14">
+      <data key="d0">Chlorthalidone</data>
+      <data key="d1">treatment</data>
+      <data key="d2">Add Chlorthalidone 12.5mg</data>
+      <data key="d3">1778941063_hypertensioninadults_final.pdf</data>
+      <data key="d4">1</data>
+    </node>
+    <node id="1778941063_hypertensioninadults_final_p1_n15">
+      <data key="d0">Limit salt intake &lt;5g/day</data>
+      <data key="d1">lifestyle</data>
+      <data key="d2">Limit salt intake to &lt;5g/day</data>
+      <data key="d3">1778941063_hypertensioninadults_final.pdf</data>
+      <data key="d4">1</data>
+    </node>
+    <node id="1778941063_hypertensioninadults_final_p1_n16">
+      <data key="d0">Physical activity 30 minutes daily</data>
+      <data key="d1">lifestyle</data>
+      <data key="d2">Physical Activity: 30 minutes daily</data>
+      <data key="d3">1778941063_hypertensioninadults_final.pdf</data>
+      <data key="d4">1</data>
+    </node>
+    <node id="1778941063_hypertensioninadults_final_p1_n17">
+      <data key="d0">Weight management BMI &lt;23 kg/m2</data>
+      <data key="d1">lifestyle</data>
+      <data key="d2">Weight Management: Keep BMI &lt;23 kg/m2</data>
+      <data key="d3">1778941063_hypertensioninadults_final.pdf</data>
+      <data key="d4">1</data>
+    </node>
+    <node id="1778941063_hypertensioninadults_final_p1_n18">
+      <data key="d0">BP measurement at every clinical visit</data>
+      <data key="d1">monitoring</data>
+      <data key="d2">BP to be measured at every clinical visit</data>
+      <data key="d3">1778941063_hypertensioninadults_final.pdf</data>
+      <data key="d4">1</data>
+    </node>
+    <node id="1778941063_hypertensioninadults_final_p1_n19">
+      <data key="d0">Orthostatic BP assessment in adults ≥65 years</data>
+      <data key="d1">monitoring</data>
+      <data key="d2">Assess orthostatic BP at every visit of adults ≥ 65 years</data>
+      <data key="d3">1778941063_hypertensioninadults_final.pdf</data>
+      <data key="d4">1</data>
+    </node>
+    <node id="1778941063_hypertensioninadults_final_p1_n20">
+      <data key="d0">Referral for suspected organ damage</data>
+      <data key="d1">referral</data>
+      <data key="d2">Refer/admit if symptoms or organ damage suspected</data>
+      <data key="d3">1778941063_hypertensioninadults_final.pdf</data>
+      <data key="d4">1</data>
+    </node>
+    <edge source="1726567245_diabetes_mellitus_type_2_p1_n1" target="1726567245_diabetes_mellitus_type_2_p1_n2">
+      <data key="d5">has_symptom</data>
+      <data key="d6">Osmotic symptoms (polyuria, polydipsia, polyphagia, nocturia)</data>
+      <data key="d7">1726567245_diabetes_mellitus_type_2.pdf</data>
+      <data key="d8">1</data>
+      <data key="d9">exact_normalized_block_match</data>
+      <data key="d10">evidence_matched_pending_clinical_review</data>
+      <data key="d11">68</data>
+      <data key="d12">[285.13, 1030.44, 813.28, 1276.07]</data>
+    </edge>
+    <edge source="1726567245_diabetes_mellitus_type_2_p1_n1" target="1726567245_diabetes_mellitus_type_2_p1_n3">
+      <data key="d5">has_threshold</data>
+      <data key="d6">FPG ≥126 mg/dL</data>
+      <data key="d7">1726567245_diabetes_mellitus_type_2.pdf</data>
+      <data key="d8">1</data>
+      <data key="d9">diabetes_visual_region_component_match</data>
+      <data key="d10">visual_region_match_pending_clinical_review</data>
+      <data key="d11">visual_region</data>
+      <data key="d12">[380, 270, 850, 390]</data>
+    </edge>
+    <edge source="1726567245_diabetes_mellitus_type_2_p1_n1" target="1726567245_diabetes_mellitus_type_2_p1_n4">
+      <data key="d5">has_threshold</data>
+      <data key="d6">2‑hour plasma glucose ≥200 mg/dL</data>
+      <data key="d7">1726567245_diabetes_mellitus_type_2.pdf</data>
+      <data key="d8">1</data>
+      <data key="d9">diabetes_visual_region_component_match</data>
+      <data key="d10">visual_region_match_pending_clinical_review</data>
+      <data key="d11">visual_region</data>
+      <data key="d12">[380, 270, 850, 390]</data>
+    </edge>
+    <edge source="1726567245_diabetes_mellitus_type_2_p1_n1" target="1726567245_diabetes_mellitus_type_2_p1_n5">
+      <data key="d5">has_threshold</data>
+      <data key="d6">HbA1c ≥6.5%</data>
+      <data key="d7">1726567245_diabetes_mellitus_type_2.pdf</data>
+      <data key="d8">1</data>
+      <data key="d9">exact_normalized_block_match</data>
+      <data key="d10">evidence_matched_pending_clinical_review</data>
+      <data key="d11">51</data>
+      <data key="d12">[285.12, 1285.95, 809.42, 1463.64]</data>
+    </edge>
+    <edge source="1726567245_diabetes_mellitus_type_2_p1_n1" target="1726567245_diabetes_mellitus_type_2_p1_n6">
+      <data key="d5">has_risk_factor</data>
+      <data key="d6">First degree relative with diabetes</data>
+      <data key="d7">1726567245_diabetes_mellitus_type_2.pdf</data>
+      <data key="d8">1</data>
+      <data key="d9">exact_normalized_block_match</data>
+      <data key="d10">evidence_matched_pending_clinical_review</data>
+      <data key="d11">56</data>
+      <data key="d12">[19.08, 1136.83, 264.64, 1155.08]</data>
+    </edge>
+    <edge source="1726567245_diabetes_mellitus_type_2_p1_n1" target="1726567245_diabetes_mellitus_type_2_p1_n7">
+      <data key="d5">has_risk_factor</data>
+      <data key="d6">Physical inactivity</data>
+      <data key="d7">1726567245_diabetes_mellitus_type_2.pdf</data>
+      <data key="d8">1</data>
+      <data key="d9">exact_normalized_block_match</data>
+      <data key="d10">evidence_matched_pending_clinical_review</data>
+      <data key="d11">62</data>
+      <data key="d12">[19.08, 1298.86, 151.4, 1317.12]</data>
+    </edge>
+    <edge source="1726567245_diabetes_mellitus_type_2_p1_n1" target="1726567245_diabetes_mellitus_type_2_p1_n8">
+      <data key="d5">has_risk_factor</data>
+      <data key="d6">Polycystic ovary syndrome (PCOS)</data>
+      <data key="d7">1726567245_diabetes_mellitus_type_2.pdf</data>
+      <data key="d8">1</data>
+      <data key="d9">exact_normalized_block_match</data>
+      <data key="d10">evidence_matched_pending_clinical_review</data>
+      <data key="d11">63</data>
+      <data key="d12">[19.08, 1325.87, 265.05, 1344.12]</data>
+    </edge>
+    <edge source="1726567245_diabetes_mellitus_type_2_p1_n1" target="1726567245_diabetes_mellitus_type_2_p1_n9">
+      <data key="d5">managed_by</data>
+      <data key="d6">• Dietary modification</data>
+      <data key="d7">1726567245_diabetes_mellitus_type_2.pdf</data>
+      <data key="d8">1</data>
+      <data key="d9">exact_normalized_block_match</data>
+      <data key="d10">evidence_matched_pending_clinical_review</data>
+      <data key="d11">37</data>
+      <data key="d12">[243.12, 622.38, 393.32, 640.64]</data>
+    </edge>
+    <edge source="1726567245_diabetes_mellitus_type_2_p1_n1" target="1726567245_diabetes_mellitus_type_2_p1_n10">
+      <data key="d5">managed_by</data>
+      <data key="d6">• Physical activity</data>
+      <data key="d7">1726567245_diabetes_mellitus_type_2.pdf</data>
+      <data key="d8">1</data>
+      <data key="d9">exact_normalized_block_match</data>
+      <data key="d10">evidence_matched_pending_clinical_review</data>
+      <data key="d11">40</data>
+      <data key="d12">[243.12, 688.36, 359.66, 706.62]</data>
+    </edge>
+    <edge source="1778941063_hypertensioninadults_final_p1_n1" target="1778941063_hypertensioninadults_final_p1_n2">
+      <data key="d5">has_risk_factor</data>
+      <data key="d6">• High salt</data>
+      <data key="d7">1778941063_hypertensioninadults_final.pdf</data>
+      <data key="d8">1</data>
+      <data key="d9">exact_normalized_block_match</data>
+      <data key="d10">evidence_matched_pending_clinical_review</data>
+      <data key="d11">12</data>
+      <data key="d12">[392.34, 186.65, 476.2, 338.67]</data>
+    </edge>
+    <edge source="1778941063_hypertensioninadults_final_p1_n1" target="1778941063_hypertensioninadults_final_p1_n3">
+      <data key="d5">has_risk_factor</data>
+      <data key="d6">• Sedentary</data>
+      <data key="d7">1778941063_hypertensioninadults_final.pdf</data>
+      <data key="d8">1</data>
+      <data key="d9">exact_normalized_block_match</data>
+      <data key="d10">evidence_matched_pending_clinical_review</data>
+      <data key="d11">12</data>
+      <data key="d12">[392.34, 186.65, 476.2, 338.67]</data>
+    </edge>
+    <edge source="1778941063_hypertensioninadults_final_p1_n1" target="1778941063_hypertensioninadults_final_p1_n4">
+      <data key="d5">has_risk_factor</data>
+      <data key="d6">• Tobacco and alcohol</data>
+      <data key="d7">1778941063_hypertensioninadults_final.pdf</data>
+      <data key="d8">1</data>
+      <data key="d9">exact_normalized_block_match</data>
+      <data key="d10">evidence_matched_pending_clinical_review</data>
+      <data key="d11">12</data>
+      <data key="d12">[392.34, 186.65, 476.2, 338.67]</data>
+    </edge>
+    <edge source="1778941063_hypertensioninadults_final_p1_n1" target="1778941063_hypertensioninadults_final_p1_n5">
+      <data key="d5">has_risk_factor</data>
+      <data key="d6">• Obesity</data>
+      <data key="d7">1778941063_hypertensioninadults_final.pdf</data>
+      <data key="d8">1</data>
+      <data key="d9">exact_normalized_block_match</data>
+      <data key="d10">evidence_matched_pending_clinical_review</data>
+      <data key="d11">12</data>
+      <data key="d12">[392.34, 186.65, 476.2, 338.67]</data>
+    </edge>
+    <edge source="1778941063_hypertensioninadults_final_p1_n1" target="1778941063_hypertensioninadults_final_p1_n6">
+      <data key="d5">has_threshold</data>
+      <data key="d6">Normal             Systolic &lt;120 AND Diastolic&lt;80</data>
+      <data key="d7">1778941063_hypertensioninadults_final.pdf</data>
+      <data key="d8">1</data>
+      <data key="d9">hypertension_table_row_component_match</data>
+      <data key="d10">visual_region_match_pending_clinical_review</data>
+      <data key="d11">visual_region</data>
+      <data key="d12">[490, 195, 735, 235]</data>
+    </edge>
+    <edge source="1778941063_hypertensioninadults_final_p1_n1" target="1778941063_hypertensioninadults_final_p1_n7">
+      <data key="d5">has_threshold</data>
+      <data key="d6">Elevated BP      Systolic 120-139 AND/ OR Diastolic 80-89</data>
+      <data key="d7">1778941063_hypertensioninadults_final.pdf</data>
+      <data key="d8">1</data>
+      <data key="d9">hypertension_table_row_component_match</data>
+      <data key="d10">visual_region_match_pending_clinical_review</data>
+      <data key="d11">visual_region</data>
+      <data key="d12">[480, 240, 735, 280]</data>
+    </edge>
+    <edge source="1778941063_hypertensioninadults_final_p1_n1" target="1778941063_hypertensioninadults_final_p1_n8">
+      <data key="d5">has_threshold</data>
+      <data key="d6">Hypertension     Grade 1              Systolic 140-159 AND/ OR Diastolic 90-99</data>
+      <data key="d7">1778941063_hypertensioninadults_final.pdf</data>
+      <data key="d8">1</data>
+      <data key="d9">hypertension_table_row_component_match</data>
+      <data key="d10">visual_region_match_pending_clinical_review</data>
+      <data key="d11">visual_region</data>
+      <data key="d12">[480, 270, 735, 310]</data>
+    </edge>
+    <edge source="1778941063_hypertensioninadults_final_p1_n1" target="1778941063_hypertensioninadults_final_p1_n9">
+      <data key="d5">has_threshold</data>
+      <data key="d6">Hypertension     Grade 2             Systolic 160-179 AND/ OR Diastolic 100-109</data>
+      <data key="d7">1778941063_hypertensioninadults_final.pdf</data>
+      <data key="d8">1</data>
+      <data key="d9">hypertension_table_row_component_match</data>
+      <data key="d10">visual_region_match_pending_clinical_review</data>
+      <data key="d11">visual_region</data>
+      <data key="d12">[480, 300, 735, 340]</data>
+    </edge>
+    <edge source="1778941063_hypertensioninadults_final_p1_n1" target="1778941063_hypertensioninadults_final_p1_n10">
+      <data key="d5">has_threshold</data>
+      <data key="d6">Hypertension       Grade 3              Systolic ≥ 180 AND/ OR Diastolic ≥ 110</data>
+      <data key="d7">1778941063_hypertensioninadults_final.pdf</data>
+      <data key="d8">1</data>
+      <data key="d9">hypertension_table_row_component_match</data>
+      <data key="d10">visual_region_match_pending_clinical_review</data>
+      <data key="d11">visual_region</data>
+      <data key="d12">[480, 330, 735, 375]</data>
+    </edge>
+    <edge source="1778941063_hypertensioninadults_final_p1_n1" target="1778941063_hypertensioninadults_final_p1_n11">
+      <data key="d5">has_threshold</data>
+      <data key="d6">Systolic BP ≥140 AND/OR Diastolic BP ≥ 90 mmHg on two different clinic visits</data>
+      <data key="d7">1778941063_hypertensioninadults_final.pdf</data>
+      <data key="d8">1</data>
+      <data key="d9">exact_normalized_block_match</data>
+      <data key="d10">evidence_matched_pending_clinical_review</data>
+      <data key="d11">14</data>
+      <data key="d12">[397.03, 414.23, 614.66, 558.26]</data>
+    </edge>
+    <edge source="1778941063_hypertensioninadults_final_p1_n1" target="1778941063_hypertensioninadults_final_p1_n12">
+      <data key="d5">treated_with</data>
+      <data key="d6">Prescribe Amlodipine 5mg</data>
+      <data key="d7">1778941063_hypertensioninadults_final.pdf</data>
+      <data key="d8">1</data>
+      <data key="d9">exact_normalized_block_match</data>
+      <data key="d10">evidence_matched_pending_clinical_review</data>
+      <data key="d11">23</data>
+      <data key="d12">[436.82, 889.83, 778.99, 1133.01]</data>
+    </edge>
+    <edge source="1778941063_hypertensioninadults_final_p1_n1" target="1778941063_hypertensioninadults_final_p1_n13">
+      <data key="d5">treated_with</data>
+      <data key="d6">Add Telmisartan 40mg</data>
+      <data key="d7">1778941063_hypertensioninadults_final.pdf</data>
+      <data key="d8">1</data>
+      <data key="d9">exact_normalized_block_match</data>
+      <data key="d10">evidence_matched_pending_clinical_review</data>
+      <data key="d11">23</data>
+      <data key="d12">[436.82, 889.83, 778.99, 1133.01]</data>
+    </edge>
+  </graph>
+</graphml>
